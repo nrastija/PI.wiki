@@ -194,7 +194,7 @@ In subsequent versions, the implementation of other requirements is planned:
 
 **Figure 1.** Presentation of FZ 1 - The system will enable the registration of employees:
 <br>
-[![View FZ-1 - The system will enable employee registration](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Login.png)](https://github.com /foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Login.png)
+[![View FZ-1 - The system will enable employee registration](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Login.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Login.png)
 
 **Figure 2.** Display of FZ 2 - The system will enable a detailed display of information about the selected timetable:
 <br>
@@ -229,3 +229,5 @@ In subsequent versions, the implementation of other requirements is planned:
 
 **Figure 10.** Wireframe view of the user for the TestoBus system:
 [![User wireframe view for the TestoBus system:](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)](https://github.com/foivz/ pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)
+**Slika 10.** Wireframe prikaz korisnika za TestoBus sustav:
+[![Wireframe prikaz korisnika za TestoBus sustav:](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)
