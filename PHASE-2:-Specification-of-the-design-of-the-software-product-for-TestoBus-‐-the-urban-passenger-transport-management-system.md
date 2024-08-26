@@ -70,7 +70,7 @@ In some situations, it may be necessary to delete the existing timetable from th
 <br>
 [![Class diagram for UC1](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/Dijagram%20klasa%201%20(FZ-4).jpg)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/Dijagram%20klasa%201%20(FZ-4).jpg)
 
-# of classesUC1
+# classesUC1
 The functionality for managing timetable information consists of the following classes:
 
 <ul>
@@ -93,18 +93,19 @@ The functionality for managing timetable information consists of the following c
 
 <div align="center">
 
-| **NAME** | **DESCRIPTION** |
-|-------------------|--------------------------- -------------------------------------------------- -------------------------------------------------- ----------------------------------|
-| **Name** | Enable structured printing of general information about the train schedule. |
-| **Short description** | Users have the option of structured printout of train schedule information using a printer. |
-| **Participants** | User. |
-| **Triggers** | The user accesses the timetable interface, selects the timetable and presses the "Print" button. |
-| **Prerequisite** | There is already a defined timetable. <br /> The selected print format is valid. |
-| **System state after successful execution** | The user is physically printed out the timetable and all the information about it. |
-| **Exceptions** | Not applicable. |
-| **State of the system after an exception occurs** | Not applicable. |
-| **Standard Process** | (1) The user goes to the timetable interface.<br /> (2) The user selects the desired timetable.<br /> (3) The user presses the "Print" button.<br /> (4) The user selects the print format.< br /> (5) The system records the request.<br /> (6) The system forwards the printing request to the printer.<br /> (7) The user receives a physical printout of the timetable.<br /> |
-| **Alternative Process** | A<br /> (1-4) Same as the standard process.<br /> (5) The selected format does not exist or cannot be printed, returning to the timetable interface. |
+| **NAME**                     | **DESCRIPTION**                                                                                         |
+|------------------------------|---------------------------------------------------------------------------------------------------------|
+| **Name**                     | Enable structured printing of general information about the train schedule.                            |
+| **Short description**        | Users have the option of structured printout of train schedule information using a printer.             |
+| **Participants**             | User.                                                                                                  |
+| **Triggers**                 | The user accesses the timetable interface, selects the timetable, and presses the "Print" button.        |
+| **Prerequisite**             | There is already a defined timetable.<br> The selected print format is valid.                           |
+| **System state after successful execution** | The user receives a physical printout of the timetable and all the information about it.              |
+| **Exceptions**               | Not applicable.                                                                                       |
+| **State of the system after an exception occurs** | Not applicable.                                                                                       |
+| **Standard Process**         | (1) The user goes to the timetable interface.<br> (2) The user selects the desired timetable.<br> (3) The user presses the "Print" button.<br> (4) The user selects the print format.<br> (5) The system records the request.<br> (6) The system forwards the printing request to the printer.<br> (7) The user receives a physical printout of the timetable. |
+| **Alternative Process**      | A<br> (1-4) Same as the standard process.<br> (5) The selected format does not exist or cannot be printed, returning to the timetable interface. |
+
 
 </div>
 
@@ -163,7 +164,7 @@ The sequence diagram shows the steps performed to generate a structured printout
 <br>
 [![Class Diagram for UC2](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/Dijagram%20klasa%202%20(FZ-6).jpg)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/Dijagram%20klasa%202%20(FZ-6).jpg)
 
-# of classesUC2
+# classesUC2
 The functionality for managing timetable information consists of the following classes:
 
 <ul>
