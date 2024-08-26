@@ -198,36 +198,34 @@ In subsequent versions, the implementation of other requirements is planned:
 
 **Figure 2.** Display of FZ 2 - The system will enable a detailed display of information about the selected timetable:
 <br>
-[![Display FZ 2 - The system will enable detailed display of information about the selected timetable](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_VozniRed.png)](https:/ /github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_VozniRed.png)
+[![Display FZ 2 - The system will enable detailed display of information about the selected timetable](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_VozniRed.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_VozniRed.png)
 
 **Figure 3.** Display of FZ 3 - The system will enable the display of the current location of the bus via the GPS system:
 <br>
-[![Display FZ-3 - The system will enable displaying the current location of the bus via the GPS system](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Tracking.png)](https: //github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Tracking.png)
+[![Display FZ-3 - The system will enable displaying the current location of the bus via the GPS system](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Tracking.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Tracking.png)
 
 **Figure 4.** Display of FZ 4 - The system will enable by managing information about the train schedule:
 <br>
-[![Display FZ 4 - The system will enable the management of timetable information](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Uredivanje.png)](https://github .com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Uredivanje.png)
+[![Display FZ 4 - The system will enable the management of timetable information](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Uredivanje.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Uredivanje.png)
 
 **Figure 5.** Display of FZ 5 - The system will enable the display of defined timetables and buses in the system:
 <br>
-[![Display FZ 5 - The system will enable the display of defined timetables and buses in the system](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_PrikazPodataka.png)](https: //github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_PrikazPodataka.png)
+[![Display FZ 5 - The system will enable the display of defined timetables and buses in the system](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_PrikazPodataka.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_PrikazPodataka.png)
 
 **Figure 6.** Display of FZ 6 - The system will enable a structured printout of general information about the timetable:
 <br>
-[![View FZ 6 - The system will enable structured printing of general information about the timetable](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Ispis.png)](https:/ /github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Ispis.png)
+[![View FZ 6 - The system will enable structured printing of general information about the timetable](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Ispis.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Ispis.png)
 
 **Figure 7.** Display of FZ 7 - The system will enable the purchase of a bus ticket digitally:
 <br>
-[![Display FZ 7 - The system will enable the purchase of a bus ticket digitally](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_KupnjaKarte.png)](https://github. com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_KupnjaKarte.png)
+[![Display FZ 7 - The system will enable the purchase of a bus ticket digitally](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_KupnjaKarte.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_KupnjaKarte.png)
 
 **Figure 8.** Display FZ 8 - The system will be able to determine the current number of passengers in the bus for each bus:
 <br>
-[![Display FZ 8 - The system will be able to determine the current number of passengers in the bus for each bus](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_BrojPutnika.png)](https ://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_BrojPutnika.png)
+[![Display FZ 8 - The system will be able to determine the current number of passengers in the bus for each bus](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_BrojPutnika.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_BrojPutnika.png)
 
 **Figure 9.** Employee wireframe view for the TestoBus system:
-[![Employee Wireframe view for TestoBus system](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Wireframe.png)](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Wireframe.png) -zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_Wireframe.png)
+[![Employee Wireframe view for TestoBus system](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Wireframe.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_Wireframe.png)
 
 **Figure 10.** Wireframe view of the user for the TestoBus system:
-[![User wireframe view for the TestoBus system:](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)](https://github.com/foivz/ pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)
-**Slika 10.** Wireframe prikaz korisnika za TestoBus sustav:
-[![Wireframe prikaz korisnika za TestoBus sustav:](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)](https://github.com/foivz/pi2024-zadace-nrastija22foi/blob/056fdbf81ef02f9cfe21980b20e3a8c440ec884c/Documentation/TestoBus_WireframeKorisnik.png)
+[![User wireframe view for the TestoBus system:](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_WireframeKorisnik.png)](https://github.com/nrastija/PI/blob/1228627fdef31a45d0e529154a8951bc1ec98813/Documentation/TestoBus_WireframeKorisnik.png)
