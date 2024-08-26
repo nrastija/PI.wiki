@@ -14,20 +14,18 @@
 
 <div align="center">
 
-| **NAME** | **DESCRIPTION** 
-|
-|-------------------|--------------------------- -------------------------------------------------- -------------------------------------------------- ----------------------------------|
-| **Name** | Enable management of train schedule information. |
-| **Short description** | Employees have the option of entering a new timetable into the system and editing or deleting an existing timetable defined in the system. |
-| **Participants** | Employee. |
-| **Triggers** | The employee accesses the form for entering the timetable / editing the existing timetable or presses the button to delete the timetable. |
-| **Prerequisite** | The employee is logged into the application. The session has not timed out. There is already a defined timetable (to be updated or deleted). |
+| **NAME**                     | **DESCRIPTION**                                                                                     |
+|------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Name**                     | Enable management of train schedule information.                                                    |
+| **Short description**        | Employees have the option of entering a new timetable into the system and editing or deleting an existing timetable defined in the system. |
+| **Participants**             | Employee.                                                                                          |
+| **Triggers**                 | The employee accesses the form for entering the timetable / editing the existing timetable or presses the button to delete the timetable. |
+| **Prerequisite**             | The employee is logged into the application. The session has not timed out. There is already a defined timetable (to be updated or deleted). |
 | **System state after successful execution** | A new timetable has been defined in the system or an existing timetable has been updated or an existing timetable has been deleted. |
-| **Exceptions** | Not applicable. |
-| **State of the system after an exception occurs** | Not applicable. |
-| **Standard Process** | (1) The employee logs into the system.<br /> (2) The employee goes to the schedule interface.<br /> (3) The employee goes to enter a new schedule or selects an existing schedule.<br /> (4) System checks whether the session has expired.<br /> (5) The employee enters information for a new or existing timetable, or deletes it.<br /> (6) The employee confirms the changes.<br /> (7) The system stores all changes that was made by the employee.<br /> (8) The system returns to the timetable interface. |
-| **Alternative Process** | A<br /> (1-4) Same as standard process.<br /> (5) Selected format does not exist or cannot be printed, returning to timetable interface. |
-
+| **Exceptions**               | Not applicable.                                                                                   |
+| **State of the system after an exception occurs** | Not applicable.                                                                                   |
+| **Standard Process**         | (1) The employee logs into the system.<br> (2) The employee goes to the schedule interface.<br> (3) The employee goes to enter a new schedule or selects an existing schedule.<br> (4) System checks whether the session has expired.<br> (5) The employee enters information for a new or existing timetable, or deletes it.<br> (6) The employee confirms the changes.<br> (7) The system stores all changes that were made by the employee.<br> (8) The system returns to the timetable interface. |
+| **Alternative Process**      | A<br> (1-4) Same as standard process.<br> (5) Selected format does not exist or cannot be printed, returning to timetable interface. |
 </div>
 
 #### 2.2.2 Sketches of screens included in UC1
