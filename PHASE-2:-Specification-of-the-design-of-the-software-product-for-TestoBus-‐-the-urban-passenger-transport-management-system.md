@@ -14,7 +14,8 @@
 
 <div align="center">
 
-| **NAME** | **DESCRIPTION** |
+| **NAME** | **DESCRIPTION** 
+|
 |-------------------|--------------------------- -------------------------------------------------- -------------------------------------------------- ----------------------------------|
 | **Name** | Enable management of train schedule information. |
 | **Short description** | Employees have the option of entering a new timetable into the system and editing or deleting an existing timetable defined in the system. |
